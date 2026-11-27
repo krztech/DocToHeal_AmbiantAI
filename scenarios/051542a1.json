@@ -1,0 +1,159 @@
+{
+ "name": "recording 051542a1",
+ "recording": "test_recordings\\051542a1f1084596baf64741d212c370",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.35,
+   "end": 6.61,
+   "role": "Patient",
+   "text": "குட் மார்னிங் டாக்டர் உள்ளே வரலாமா எஸ் ப்ளீஸ் மேம் ஓகே டாக்டர்",
+   "english": "Can you come in good morning S pulse ma'am ok"
+  },
+  {
+   "start": 8.37,
+   "end": 18.95,
+   "role": "Patient",
+   "text": "டாக்டர் எனக்கு முதுகு வந்து பயங்கரமாக அக்கிது கரெக்டாக இந்த அடி பகுதியில் இருப்புக்கு மேலே அது எனக்கு வலி வரதுனால என்னால் மூச்சு ஒரு ரொம்ப ச சிரமமாக இருக்குது எனக்கு",
+   "english": "I have a backache, and I'm terribly sick, and it hurts me above this bottom line, so I breathe. It's very difficult for me."
+  },
+  {
+   "start": 19.25,
+   "end": 19.88,
+   "role": "Doctor",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 23.23,
+   "end": 35.43,
+   "role": "Doctor",
+   "text": "ஓகே நீங்கள் ஏதாச்சும் ஒர்க் அவுட்டார் ஏதாச்சும் ஃபிசிக்கல் திங்ஸ் வந்து ஏதாச்சும் பண்ணுறீங்களா இல்லை வெயிட் ஏதாச்சும் நேரத்தை தூக்கும் போது உங்களுக்கு ஏதாச்சும் பெயின் வந்த மாதிரி ஃபீலாகிச்சுங்களா",
+   "english": "Okay, are you working out or doing anything physical? Do you feel any pain while lifting weights?"
+  },
+  {
+   "start": 35.84,
+   "end": 45.26,
+   "role": "Patient",
+   "text": "நேத்து எதுவும் பண்ணல டாக்டர் அதுக்கு முன்னாடி வந்து என்னன்னா சிலிண்டர் காலி ஆயிடுச்சின்னு சொல்லிட்டு சிலிண்டர் மட்டும் ஃபுல் சிலிண்டர் மட்டும் வீட்டில் மாத்தினேன்",
+   "english": "I didn't do anything yesterday, so I came back and told him that the cylinder was empty and only the full cylinder was left at home."
+  },
+  {
+   "start": 45.37,
+   "end": 45.86,
+   "role": "Doctor",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 45.68,
+   "end": 52.73,
+   "role": "Patient",
+   "text": "அதுக்கப்புறம் லைட்டாக பிடிச்ச மாதிரி இருந்துச்சு அதுக்கப்புறம் ஆனால் வால்னி ஸ்ப்ரேலாம் அடிச்சு எனக்கு ஓகே அப்படின்ற மாதிரி இருந்தது",
+   "english": "There is a light-weight model on the other side. On the other hand, the Valney Sprailam I was like, OK."
+  },
+  {
+   "start": 52.93,
+   "end": 53.41,
+   "role": "Doctor",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 54.13,
+   "end": 58.94,
+   "role": "Patient",
+   "text": "பட் ஆனா அப்பயுமே அப்போ ரிலீஃபா இருந்தது ஆனா இப்போ ரொம்ப ஓவரா அழித்தது டாக்டர்",
+   "english": "But then there was relief, but now there is so much destruction."
+  },
+  {
+   "start": 59.03,
+   "end": 74.97,
+   "role": "Doctor",
+   "text": "தட் இஸ் த எக்ஸாக்ட் இஷூ என்ன ஆச்சுன்னா நீங்கள் தூக்கும்போது மேபி நீங்கள் அந்த ஃபார்ம் அந்த பொசிஷன் தூக்குன அந்த விதம் வந்து பார்த்தீங்கன்னா அது வந்து கரெக்டாக இருந்துருக்கு ஏன்னா நீங்கள் எப்போவுமே ஓவர் வெயிட் தூக்கும் போது உங்களோட பேக் வந்து பார்த்தீங்கன்னா ஒரு",
+   "english": "That's the exact issue, what happened when you lift, Mabby, you came up with that form, that position, and it came up right. Why do you always have a backpack with you when you're overweight?"
+  },
+  {
+   "start": 68.43,
+   "end": 68.9,
+   "role": "Patient",
+   "text": "அப்படிதான் வந்து",
+   "english": "That's how it came."
+  },
+  {
+   "start": 75.46,
+   "end": 87.22,
+   "role": "Doctor",
+   "text": "கோஷேப்பில் தான் பொசிஷன் இருக்கணும் அந்த ஷேப்பில் இருக்கும்போது தான் உங்களுக்கு அந்த பேக் பெயின்லாம் வராமல் இருக்கும் உங்களுக்கு வந்து அது சின்ன இஷ்யூ தான் நான் உங்களுக்கு ஒரு சில டேப்லெட்டும் ஒரு மெடிசினும் ஸ்ப்ரே மாதிரி கொடுக்குறேன்",
+   "english": "The only time you don't get that pack of painkillers is when it's in the same shape as the position in the casket. It's a small issue. I'll give you a few tablets and a medicine spray sample."
+  },
+  {
+   "start": 88.59,
+   "end": 103.05,
+   "role": "Doctor",
+   "text": "அதை வந்து நீங்கள் ஃபாலோ பண்ணுங்கள் ஒரு ஒன் வீக் ஆகும் ஒன் வீக் வந்து ஃபாலோ பண்ணுங்கள் ஒன் வீக் கழித்து சரியாகிடும் அப்படியும் சரியா இல்லைன்னா நீங்கள் வாங்க வில் ஸ்கேன் டெஸ்ட் ரிகார்டிங் திஸ் இஷ்யூ",
+   "english": "Come and follow it. come and follow 1 week is 1 week 1 week later it'll be fine, but if it's not, you buy it. Scan Test Recording This Issue"
+  },
+  {
+   "start": 99.66,
+   "end": 100.03,
+   "role": "Patient",
+   "text": "தான்",
+   "english": "It's the"
+  },
+  {
+   "start": 103.27,
+   "end": 111.96,
+   "role": "Patient",
+   "text": "ஓகே டாக்டர் கண்டிப்பாக ஒரு ரெண்டு வீக் மாற்ற எடுத்தால் சரியாகுமா ஏன்னா நான் நார்மலாக அதுக்கு முன்னாடி பெயின் கில்லர் மாதிரி டேப்லெட் வந்து நான் எடுத்தேன் ஏன்னா பெயின் ஓவராக இருக்குதுன்னா",
+   "english": "Ok is it okay to take a 2 week change of course Why did I get a painkiller tablet before I was normal? Why does the pain go away?"
+  },
+  {
+   "start": 110.73,
+   "end": 111.29,
+   "role": "Doctor",
+   "text": "என்ன ஃபீஸ்",
+   "english": "What's the fizz"
+  },
+  {
+   "start": 112.45,
+   "end": 121.83,
+   "role": "Patient",
+   "text": "ஸோ ஜீரோ டால் தான் நான் எடுத்தேன் பட் அப்போவுமே வந்து அந்த ஒரு ஒரு மணி நேரத்துக்கு ரிலீஃபாக இருந்தது ஆனால் அதுக்கப்புறம் வந்து எனக்கு அந்த பெயின் வந்து திரும்பி ஸ்டார்ட் ஆயிடுச்சு",
+   "english": "So zero dull is all I took. But then it came and it was a relief for an hour, but after that I got the pain and started coming back."
+  },
+  {
+   "start": 121.94,
+   "end": 131.13,
+   "role": "Doctor",
+   "text": "ஓகேங்க சரி ஓகே உங்களுக்கு இந்த மாதிரி டவுட் இருக்குன்னா நம்ம வில் டூ டெஸ்ட் பை டுடே அண்ட் வில் சி வாட் இஸ் த இஷ்யூ இன் யுவர்",
+   "english": "Okay, okay, if you have a towel like this, our bow. two test by Today's and Will C fits The Issue in Your"
+  },
+  {
+   "start": 133.17,
+   "end": 134.84,
+   "role": "Patient",
+   "text": "ஓகே டாட் தேங்க் யூ",
+   "english": "Ok dot thank you"
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

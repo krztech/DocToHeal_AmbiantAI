@@ -1,0 +1,37 @@
+{
+  "version": "0.1-initial",
+  "date": "2026-10-23",
+  "status": "INITIAL targets (the Commit / Plan / Stretch table agreed on 23 Oct 2026). To be revised at the stage gates in STAGED_ROADMAP.md; every revision is appended to history.",
+  "levels": "Commit = conservative, must be met to pass the stage. Plan = expected. Stretch = best credible. null = no value set yet.",
+  "metrics": {
+    "oiwer":   {"part": "speech",      "unit": "%", "better": "lower",  "commit": 33,   "plan": 25,   "stretch": 20,   "basis": "0.74 x baseline 44.3 (fine-tuning precedent, arXiv 2603.02813 / 2603.06373); stretch = IndicConformer level on Voice of India (19.9)"},
+    "wer":     {"part": "speech",      "unit": "%", "better": "lower",  "commit": 39,   "plan": 31,   "stretch": 26,   "basis": "OIWER + 6 (average gap, arXiv 2603.00941)"},
+    "cer":     {"part": "speech",      "unit": "%", "better": "lower",  "commit": 23,   "plan": 18,   "stretch": 15,   "basis": "floor(0.6 x WER); Hindi CER/WER ratio 0.58 to 0.59 (arXiv 2603.02813), unverified for Tamil"},
+    "critical_items_ok": {"part": "speech", "unit": "%", "better": "higher", "commit": 95, "plan": 98, "stretch": 99, "basis": "proposed; drugs, doses, numbers, negations correct or flagged; no unflagged wrong dose"},
+    "der":     {"part": "diarization", "unit": "%", "better": "lower",  "commit": 12,   "plan": 10,   "stretch": 8,    "basis": "DASHA, arXiv 2603.06373: generic 9.31 to 12.21, fine-tuned 7.76 to 8.47 (no collar, overlap scored)"},
+    "der_collar_250ms": {"part": "diarization", "unit": "%", "better": "lower", "commit": null, "plan": null, "stretch": null, "basis": "calibrate on the gold set; no clinical published value"},
+    "jer":     {"part": "diarization", "unit": "%", "better": "lower",  "commit": 20,   "plan": 15,   "stretch": 12,   "basis": "estimate; no clinical published value"},
+    "ber":     {"part": "diarization", "unit": "%", "better": "lower",  "commit": null, "plan": null, "stretch": null, "basis": "metric not defined yet"},
+    "speaker_count_acc": {"part": "diarization", "unit": "%", "better": "higher", "commit": 95, "plan": 97, "stretch": 99, "basis": "estimate; vendor figures only"},
+    "role_label_acc": {"part": "diarization", "unit": "%", "better": "higher", "commit": 90, "plan": 95, "stretch": 98, "basis": "estimate; swapped Doctor/Patient roles seen in tests"},
+    "rouge1":  {"part": "notes", "unit": "fraction", "better": "higher", "commit": 0.42, "plan": 0.47, "stretch": null, "basis": "ACI-Bench: BART 0.418, ChatGPT 0.474, GPT-4 0.518, discounted for ASR noise"},
+    "rouge2":  {"part": "notes", "unit": "fraction", "better": "higher", "commit": 0.18, "plan": 0.20, "stretch": null, "basis": "ACI-Bench: BART 0.192, ChatGPT 0.190, best 0.251"},
+    "rougeL":  {"part": "notes", "unit": "fraction", "better": "higher", "commit": 0.38, "plan": 0.42, "stretch": null, "basis": "ACI-Bench: Davinci-002 0.375, ChatGPT 0.425, GPT-4 0.460"},
+    "bertscore_f1": {"part": "notes", "unit": "fraction", "better": "higher", "commit": 0.68, "plan": 0.70, "stretch": null, "basis": "provisional: one published value 70.7 (arXiv 2305.02220); pin the implementation first"},
+    "chrf":    {"part": "notes", "unit": "score", "better": "higher", "commit": null, "plan": null, "stretch": null, "basis": "track only; no clinical competitor value"},
+    "faithfulness": {"part": "notes", "unit": "%", "better": "higher", "commit": 95, "plan": 98, "stretch": null, "basis": "proposed, claim-level check; commit also needs zero uncorrected critical errors"},
+    "coverage": {"part": "notes", "unit": "%", "better": "higher", "commit": 85, "plan": 90, "stretch": null, "basis": "proposed"},
+    "focus":   {"part": "notes", "unit": "%", "better": "higher", "commit": null, "plan": null, "stretch": null, "basis": "metric not defined yet"}
+  },
+  "revision_rules": [
+    "Stage 0 (gold set measured): re-baseline OIWER to B. Speech targets are recomputed with `check_targets.py relock --baseline-oiwer B`: commit = round(0.74 x B), plan = round(0.75 x commit), both not below 20; WER = OIWER + 6; CER = floor(0.6 x WER).",
+    "Stage 0: fill der_collar_250ms from the measured ratio on the gold set; set JER / speaker-count / role targets only if the measured baseline is already better than the commit value (never loosen).",
+    "Stage 1 (no-training fixes done): re-measure; targets are tightened, not loosened, unless a metric definition changed.",
+    "Stage 2 (after fine-tuning): if the relative gain is under 15%, keep targets and collect more data; if above, re-run relock with the new baseline to set the stretch.",
+    "Stage 3 (head-to-head): replace the published 'competitive' reference with the measured best competitor on our gold set.",
+    "Any change: append an entry to history with date, stage, old and new value, and the evidence."
+  ],
+  "history": [
+    {"version": "0.1-initial", "date": "2026-10-23", "stage": "initial", "change": "created from the agreed Commit / Plan / Stretch table", "evidence": "TARGETS_v1.md, TARGETS_ACHIEVABLE.md"}
+  ]
+}

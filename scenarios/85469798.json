@@ -1,0 +1,25 @@
+{
+ "name": "recording 85469798",
+ "recording": "test_recordings\\85469798120248ec9f820046db1e0822",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

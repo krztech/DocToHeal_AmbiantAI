@@ -1,0 +1,215 @@
+{
+ "name": "recording fb83fc69",
+ "recording": "test_recordings\\fb83fc69b016473694439aa5d4742dbd",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 2.94,
+   "end": 4.69,
+   "role": "Patient",
+   "text": "Hi, sir. Good morning.",
+   "english": "Hi, sir. Good morning."
+  },
+  {
+   "start": 4.81,
+   "end": 7.95,
+   "role": "Patient",
+   "text": "Shall I come in? Yeah, you can have a seat.",
+   "english": "Shall I come in? Yeah, you can have a seat."
+  },
+  {
+   "start": 9.82,
+   "end": 24.58,
+   "role": "Patient",
+   "text": "Thank you sir. It seems like for today I have some problem in my head. It seems like left side headache issue.",
+   "english": "Thank you sir. It seems like for today I have some problem in my head. It seems like left side headache issue."
+  },
+  {
+   "start": 25.8,
+   "end": 27.37,
+   "role": "Patient",
+   "text": "last week",
+   "english": "Last week"
+  },
+  {
+   "start": 28.4,
+   "end": 48.56,
+   "role": "Patient",
+   "text": "i had a same issue for two days again it went again this week seems like the same issue came but i feel something is happening in my head i think that's why i came here please okay so for how long",
+   "english": "I had a same issue for 2 days again it went again this week seems like the same issue came but i feel something is happening in my head i think that's why i came here please okay so for how long"
+  },
+  {
+   "start": 48.18,
+   "end": 51.83,
+   "role": "Doctor",
+   "text": "for how much days you're suffering from this headache on the left side?",
+   "english": "For how much days you're suffering from this headache on the left side?"
+  },
+  {
+   "start": 51.97,
+   "end": 59.75,
+   "role": "Patient",
+   "text": "last week had for two days but this week uh yesterday from yesterday night i'm having this issue",
+   "english": "Last week had for 2 days but this week uh yesterday from yesterday night i'm having this issue"
+  },
+  {
+   "start": 60.14,
+   "end": 65.15,
+   "role": "Doctor",
+   "text": "Have you taken any medication last week?",
+   "english": "Have you taken any medication last week?"
+  },
+  {
+   "start": 64.19,
+   "end": 87.83,
+   "role": "Patient",
+   "text": "Last take I didn't take any tablets or any medication in home. I didn't care about that. But today I felt it feels something happening in my mind. That's why I came here to check up my health.",
+   "english": "Last take I didn't take any tablets or any medication in home. I didn't care about that. But today I felt it feels something happening in my mind. That's why I came here to check up my health."
+  },
+  {
+   "start": 88.39,
+   "end": 88.83,
+   "role": "Patient",
+   "text": "Hilton.",
+   "english": "Hilton."
+  },
+  {
+   "start": 89.05,
+   "end": 101.42,
+   "role": "Doctor",
+   "text": "ஓகே சோ வாட் வீல் டூ வீல் ஸ்டார்ட் வித் பேசிக் மெடிக்கேஷன் வீல் கோத் பேரஸ்டமால் ஃபைவ் ஹண்ட்ரட் எம்ஜி ப்ளஸ் ஐ விஸ்கிரைப் ஃபார் டாய்ஸ் அ டே ஃபார்",
+   "english": "Okay so watt wheel two wheel start with basic medicine wheel goth paracetamol 500 mg pulse whiskey for toys a day"
+  },
+  {
+   "start": 101.42,
+   "end": 114.02,
+   "role": "Doctor",
+   "text": "three days let's see whether it reduces any pain or not and my advice is if you are taking bath early but are you taking any head bath early in the morning or something",
+   "english": "3 days let's see whether it reduces any pain or not and my advice is if you are taking bath early but are you taking any head bath early in the morning or something"
+  },
+  {
+   "start": 113.25,
+   "end": 113.77,
+   "role": "Patient",
+   "text": "Mm-hmm.",
+   "english": "Mm-hmm."
+  },
+  {
+   "start": 114.24,
+   "end": 115.73,
+   "role": "Doctor",
+   "text": "I only",
+   "english": "I only"
+  },
+  {
+   "start": 115.73,
+   "end": 124.42,
+   "role": "Patient",
+   "text": "I had bath only weekly one time for Monday only. Okay, are you using cold water or hot water? I'm always using",
+   "english": "I had bath only weekly 1 time for Monday only. Okay, are you using cold water or hot water? I'm always using"
+  },
+  {
+   "start": 125.5,
+   "end": 132.03,
+   "role": "Patient",
+   "text": "cold water not hot water cold water means it is not a cold",
+   "english": "Cold water not hot water cold water means it is not a cold"
+  },
+  {
+   "start": 132.26,
+   "end": 133.01,
+   "role": "Doctor",
+   "text": "No.",
+   "english": "No."
+  },
+  {
+   "start": 132.3,
+   "end": 133.06,
+   "role": "Patient",
+   "text": "No, no, no.",
+   "english": "No, no, no."
+  },
+  {
+   "start": 133.44,
+   "end": 133.75,
+   "role": "Doctor",
+   "text": "I don't know.",
+   "english": "I don't know."
+  },
+  {
+   "start": 134.16,
+   "end": 148.2,
+   "role": "Doctor",
+   "text": "okay okay let's see maybe it might be related to the uh bathing as well like it may be related to the temperature of water as well okay first for first uh",
+   "english": "Okay okay let's see maybe it might be related to the uh bathing as well like it may be related to the temperature of water as well okay first for first uh"
+  },
+  {
+   "start": 148.2,
+   "end": 162.3,
+   "role": "Doctor",
+   "text": "we'll see we'll go to that someone if the pain reduces it is well and good if not we'll maybe we need to get in a cd scan for this let's see let's hope for the best",
+   "english": "We'll see we'll go to that someone if the pain reduces it is well and good if not we'll maybe we need to get in a cd scan for this let's see let's hope for the best"
+  },
+  {
+   "start": 150.84,
+   "end": 151.32,
+   "role": "Patient",
+   "text": "Yeah.",
+   "english": "Yeah."
+  },
+  {
+   "start": 159.62,
+   "end": 159.94,
+   "role": "Patient",
+   "text": "Thank you.",
+   "english": "Thank you."
+  },
+  {
+   "start": 162.96,
+   "end": 163.97,
+   "role": "Doctor",
+   "text": "as you can see",
+   "english": "As you can see"
+  },
+  {
+   "start": 164.22,
+   "end": 175.48,
+   "role": "Patient",
+   "text": "This is getting solved. Okay, doctor. As you said, I will take these medicines for two days. In case I have the same issue, I will come and let you know.",
+   "english": "This is getting solved. Okay, doctor. As you said, I will take these medicines for 2 days. In case I have the same issue, I will come and let you know."
+  },
+  {
+   "start": 176.17,
+   "end": 176.97,
+   "role": "Doctor",
+   "text": "Yeah, sure.",
+   "english": "Yeah, sure."
+  },
+  {
+   "start": 176.97,
+   "end": 177.98,
+   "role": "Patient",
+   "text": "Thank you. Thank you.",
+   "english": "Thank you. Thank you."
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

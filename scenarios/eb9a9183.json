@@ -1,0 +1,96 @@
+{
+ "name": "recording eb9a9183",
+ "recording": "test_recordings\\eb9a9183820f4028ad6e7463d7646b2a",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 0.91,
+   "end": 3.02,
+   "role": "Doctor",
+   "text": "Hello, Dr. Lowell Lama.",
+   "english": "Hello, Dr. Lowell Lama."
+  },
+  {
+   "start": 4.22,
+   "end": 4.94,
+   "role": "Doctor",
+   "text": "answer them.",
+   "english": "Answer them."
+  },
+  {
+   "start": 6.33,
+   "end": 19.29,
+   "role": "Doctor",
+   "text": "டாக்டர் எனக்கு ரொம்ப நாளாக வயிறு வலிக்குது ஸோ அது எனக்கு ரைட் சைட் பயங்கரமாக வலிக்குது அதனால் என்னால் சாப்பிட முடியல தூங்க முடியல கொஞ்சம் என்னென்னு பார்க்க முடியுமா",
+   "english": "I have had a stomach ache for a long time so it hurts terribly on my right side so I can't eat or sleep."
+  },
+  {
+   "start": 20.48,
+   "end": 28.97,
+   "role": "Doctor",
+   "text": "அப்படிங்களா என்ன சாப்பிட்டீங்க நேற்று நைட்டு வேறு ஏதாவது ஜங்க் ஃபுட்ஸ் அந்த மாதிரி எதாவது சாப்பிட்டீங்களா இல்லை ஹோட்டல்லேருந்து எதாவது வாங்கி சாப்பிட்டீங்களா",
+   "english": "Is that so? What did you eat last night? zinc fits Did you eat anything like that? Did you buy anything from the hotel?"
+  },
+  {
+   "start": 30.15,
+   "end": 32.72,
+   "role": "Patient",
+   "text": "இல்லை டாக்டர் இந்த மாதிரிலாம் எதுவும் வாங்கலை",
+   "english": "No, I don't buy anything like this."
+  },
+  {
+   "start": 33.88,
+   "end": 36.16,
+   "role": "Doctor",
+   "text": "Okay.",
+   "english": "Okay."
+  },
+  {
+   "start": 38.98,
+   "end": 44.6,
+   "role": "Doctor",
+   "text": "ஓகே அப்போது வேறு ஏதாவது வயிறு எரிச்சல் இல்லை நேற்று ஃபுல்லாக சாப்பிடாமல் இருந்தீங்களா",
+   "english": "Okay, then there was no other stomach irritation. Did you not take a walk yesterday?"
+  },
+  {
+   "start": 46.42,
+   "end": 53.66,
+   "role": "Doctor",
+   "text": "இல்லை டாக்டர் நான் நல்லா தான் சாப்பிட்டேன் நேற்று ஃபுல்லாக தண்ணி மட்டும் கொஞ்சம் கம்மியாக பிடித்தேன் மற்றபடி எதுவும் இல்லை",
+   "english": "No, I ate well. Yesterday I just took a short walk in the water. There is nothing else"
+  },
+  {
+   "start": 54.91,
+   "end": 71.31,
+   "role": "Doctor",
+   "text": "ஓக் ஓகேங்க அதுதான் மேபி ரீசனாக இருக்கலாம் ஸோ நான் இந்த டேப்லெட் மட்டும் தரேன் ஸோ இந்த டேப்லெட் மட்டும் கண்டினியூ பண்ணுங்கள் நாளைக்கு நீங்கள் இந்த டேப்லெட் எடுத்துகிட்டு எப்படி இருக்குன்னு பார்த்துட்டு திரும்பி நீங்கள் வாங்க நம்ம என்ன எதுன்னு பார்க்கலாம்",
+   "english": "Okay ok that could be the Mappy Reason so I'll just give you this tablet. So just continue with this tablet. You can take this tablet tomorrow and see how it looks and buy it again. Let's see what we have"
+  },
+  {
+   "start": 72.42,
+   "end": 73.44,
+   "role": "Doctor",
+   "text": "சரிங்க டாக்டர்",
+   "english": "OK"
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

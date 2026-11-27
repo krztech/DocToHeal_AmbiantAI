@@ -1,0 +1,51 @@
+# secrets, patient data and local state: never commit or zip these
+.env
+*.env
+api_data/
+voice_data/
+test_recordings/
+test_recordings_pinned/
+metrics/
+output/
+eval_audio/
+knowledge/
+__pycache__/
+flow_v2/.venv*/
+.venv/
+*.log
+
+# environments, secrets (root and flow_v2)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+.venv*/
+**/.venv*/
+venv/
+**/venv/
+.pytest_cache/
+
+# models, weights, large artefacts, run outputs
+models/
+pretrained_models/
+flow_v2/models/
+flow_v2/output/
+eval_output*/
+metrics_output/
+tts_audio/
+ft/
+None/
+*.zip
+*.pkl
+*.bak*
+*.err
+*.xlsx
+*.docx
+*.pyc
+
+# recorded / test consultation data (may contain patient speech or transcripts)
+records*_test/
+script_testing/
+vad_order_test/
+flow_timing_test/

@@ -1,0 +1,68 @@
+{
+ "name": "recording 665e7c01",
+ "recording": "test_recordings\\665e7c01245a4bb48dd719d3736608f5",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.28,
+   "end": 2.01,
+   "role": "Doctor",
+   "text": "Good morning, doctor.",
+   "english": "Good morning, doctor."
+  },
+  {
+   "start": 4.15,
+   "end": 15.88,
+   "role": "Doctor",
+   "text": "ஹாய் கம்மிங் ஸோ டூ யூ ஹாவ் எனி வாட்டோஸ் த ப்ராப்ளம் தட் யூ ஹேப் சார் எனக்கு வந்து தலைவருக்குது பயங்கரமான வயிறு எரிச்சல் அதுக்கப்புறம் காய்ச்சல் வேறு",
+   "english": "Hi Cumming so two of you have any fits the problem that you're having Sir, I have a terrible stomach ache and a fever."
+  },
+  {
+   "start": 17.26,
+   "end": 18.44,
+   "role": "Doctor",
+   "text": "ஓகே ஃப்ரோம் வென் ஆர் இஃப்",
+   "english": "OK From If they are"
+  },
+  {
+   "start": 21.21,
+   "end": 27.33,
+   "role": "Doctor",
+   "text": "பெயின் ஹெட் பெயின் அண்ட் ஃபீவர் சார் எனக்கு வந்து ஒரு ஒரு வாரமாக இந்த மாதிரி தான் இருக்குது ஸோ வாய்",
+   "english": "Pain Head pain and fever Sir, I have been like this for a week. so Mouth"
+  },
+  {
+   "start": 28.58,
+   "end": 44.18,
+   "role": "Doctor",
+   "text": "நான் என்ன பண்ணுறதுன்னு எனக்கு தெரியல ஓகே லெட் மீ ப்ரெஸ்கிரைப் சம் பேசிக் மெடிசன்ஸ் வீல் ட்ரை ஃபார் டூ டேஸ் அண்ட் லேட்டர் இஃப் திஸ் கண்டினியூஸ் வீல் வில் கோத் அனதர் மெடிக்கேஷன் ஃபார் டைம் பீங் ஸோ ஐ வில் ப்ரெஸ்கிரைப் ஃபைவ்",
+   "english": "I don't know what I'm doing Okay let me prescribe sum of spoken motions wheel try for 2000 later if this continues wheel goath other medicine for time being so prescriptive five"
+  },
+  {
+   "start": 44.18,
+   "end": 59.79,
+   "role": "Doctor",
+   "text": "500 mg paracetamol twice a day after food and once it reduces some pain you can if no if the pain doesn't reduce you can come back again here okay doctor thank you",
+   "english": "500 mg paracetamol twice a day after food and once it reduces some pain you can if no if the pain doesn't reduce you can come back again here okay doctor thank you"
+  }
+ ],
+ "expect": {
+  "speakers": 1,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

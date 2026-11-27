@@ -1,0 +1,145 @@
+{
+ "name": "recording 98fcb368",
+ "recording": "test_recordings\\98fcb368c18e43c1b8d979bb6f214241",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.8,
+   "end": 4.89,
+   "role": "Patient",
+   "text": "ஹைடாக்டர் ஆ சொல்லுங்கள் எப்படி இருக்கீங்க",
+   "english": "Tell me the hydroctor ah how are you"
+  },
+  {
+   "start": 5.46,
+   "end": 7.03,
+   "role": "Doctor",
+   "text": "நல்லாயிருக்கேன் அவங்களுக்கு என்ன",
+   "english": "What's good for them?"
+  },
+  {
+   "start": 7.03,
+   "end": 27.49,
+   "role": "Patient",
+   "text": "என்ன ஆச்சுன்னா ஒரு சின்ன ஒரு பிரச்சனை காலேஜில்",
+   "english": "What's the problem in college?"
+  },
+  {
+   "start": 27.49,
+   "end": 47.94,
+   "role": "Patient",
+   "text": "வந்து நான் ஓடிக்கிட்டே இருக்கும்போது பள்ளம் வந்து நடுவில் இருந்துச்சு அந்த பள்ளத்தில் வந்து எதிர்பாராத விதமாக நான் வந்து கால அதில் விட்ட உடனே எனக்கு அந்த தைஸோட மசில் வந்து கிராம்ப் ஆன மாதிரி ஃபீல் ஆச்சு அதிலிருந்து பார்த்தீங்கன்னா என்னால் ஸ்குவாட் ஒரு பொருட்க மாட்டோம் என்னால் ஒரு கன்சிஸ்டன்சியாக போடவே முடியல ஏதாச்சும் ஒரு இன்ஜுரி வந்துட்டே இருக்கு அந்த மசிலில்",
+   "english": "When I was running, I came to the pit and stood in the middle. As soon as I got into the hole and unexpectedly left it, I felt a clump in the test muscle. You see from that, I don't care about the squad. I can't bear to be a concussion. There's always an injury. In the mosque"
+  },
+  {
+   "start": 49.09,
+   "end": 60.04,
+   "role": "Patient",
+   "text": "அது எப்படி ஃபீல் ஆகுணும் எனக்கு கரெக்டாக அந்த மசில் பாயிண்ட் பண்ணி ரொம்ப வந்து டீப்பாக இருக்குது இந்த இஷ்யூனால என்னால் ஒழுங்காக கான்சன்ட்ரேஷனே பண்ண முடியல ஸ்குவாட் ஒர்க் அவுட்டை",
+   "english": "How does that make me feel? point It's too hot and dry for me to concentrate properly on this issue."
+  },
+  {
+   "start": 61.25,
+   "end": 79.33,
+   "role": "Patient",
+   "text": "இது வந்து பார்த்தீங்கன்னா மோர் தென் ஒரு டூ அண்ட் ஹாஃப் இயர்ஸ்க்கு மேலேயே எனக்கு இருக்குது அதனாலேயே என்னால் ஸ்குவாட் ஒர்க் ஓட்டுக்கு வந்து ஃபுல்லாக எனக்கு கான்சென்ட்ரேஷனே பண்ண முடியல நான் அது வந்து எந்த டாக்டர் கிட்டையும் போயிட்டு நான் செக்கும் பண்ணலை நான் இதுவும் பண்ணலை எனக்கு லாஸ்ட் வீக் கூட போடும் போது எனக்கு ரொம்ப ஹெவியாக ஃபீல் ஆயிடுச்சு அந்த மாதிரி என்னால்",
+   "english": "If you come and see this, I have more than a two and a half years left so I can walk to the squad work drive and I can't concentrate. I'm like that"
+  },
+  {
+   "start": 79.33,
+   "end": 97.41,
+   "role": "Patient",
+   "text": "கன்சிஸ்டன்சியை ஓவர் வெயிட் வச்சு என்னால் போட முடியலை நான் லைட் வச்சு வெயிட் வச்சு மட்டும்தான் போட முடியுது இவன் தான் நான் வந்து பிஃபோர் வந்து ஒரு ஸ்ட்ரெச் பண்ணுறேன் ஆஃப்டர் ஒரு ஸ்ட்ரெச் பண்ணுவேன் இருந்தாலுமே எனக்கு இந்த இஷ்யூ வந்து இருக்கும் எனக்கு இது எப்படியாச்சும் சாஃப்ட் ஒர்க் பண்ணு எனக்கு என்ன ஆச்சு தெரியல",
+   "english": "Continues Over weight Hooch I can't turn on the lights the weight of the The only one who can wear it is the one who I come and do a stretch. I'll make a stretch of water I'm still having this issue, so please make it work for me anyway. Don't know"
+  },
+  {
+   "start": 116.57,
+   "end": 137.12,
+   "role": "Doctor",
+   "text": "ஸோ தைஸ் இஷ்யூ பார்த்தீங்கன்னாக்கா உங்களுக்கு மசில் கிராம்ப் இருந்தால் அது பேஸிக்கலி நேச்சுரலாக அதுவே ஒரு த்ரீ டு ஃபோர் டேஸ் மேபி ஒன் வீக்கில் அதுவே க்யூர் ஆகிரும் நீங்கள் சொல்கிறத வச்சு பார்க்கும் போதே நீங்கள் பாடி ட்ரெயினிங் பாடி பில்டிங் காம்படிஷன் வேறு ட்ரெயின் பண்ணணும் ஸோ பேசிக்கலி ஓவர் ட்ரெயின் பண்ணுறவங்களுக்கு வந்து அவங்க மோ ப்ரெஷர் வந்து அவங்க மசிலில் கொடுக்கறதுனால",
+   "english": "So have you seen the issue? If you have a muscle clamp, it's basically a natural one. 9 Days Mabby one That's what you're talking about in the week. When you see body training body building competition, you have to train differently, so if you come to talk to over train people, they will put pressure on your muscles."
+  },
+  {
+   "start": 137.12,
+   "end": 157.68,
+   "role": "Doctor",
+   "text": "சம்டைம்ஸ் அந்த அந்த இடமே வந்து ரொம்ப ஐ மீன் டெட் ஸ்டேட் போயிடும் அப்போ வந்து என்னென்னாக்கா பிளட் ஃப்ளோவே இருக்காது அந்த மசில் வந்து ரெக்கவர் ஆகிறதுக்கு இயர்ஸ் எடுக்கலாம் இல்லை மந்த்ஸ் எடுக்கலாம் ஆனால் அந்த பீரியட் ஆஃப் டைம் வந்து ப்ராப்பர் ட்ரீட்மெண்ட் இருக்கணும் நீங்கள் அதை ஆனால் வந்து உங்களுக்கு நீங்கள் மெடிசன்ஸ் எடுக்காதோட விளைவு தான் இன்னியருக்கும் நீங்கள் அதை ஃபேஸ் பண்ணிக்கிறீங்க",
+   "english": "Stomach will come to that place and test a lot of fish. There will be no blood flow, it may take years for the muscle to come and recover, or you may take months, but that period of time will come and there will be proper treatment. motions The result of not taking it is that you're still putting it on."
+  },
+  {
+   "start": 155.21,
+   "end": 155.89,
+   "role": "Patient",
+   "text": "விளைவுதான் இங்க",
+   "english": "The result is here."
+  },
+  {
+   "start": 157.91,
+   "end": 160.31,
+   "role": "Doctor",
+   "text": "We come back for exams and everything",
+   "english": "We come back for exams and everything"
+  },
+  {
+   "start": 157.96,
+   "end": 158.52,
+   "role": "Patient",
+   "text": "விபின்னு மூவாய்",
+   "english": "Vipin Muvay"
+  },
+  {
+   "start": 160.43,
+   "end": 184.15,
+   "role": "Doctor",
+   "text": "ஸ்பெசிஃபிக்காக எந்த ரீஜனில் உங்களுக்கு மசில் இது டெத் ஸ்டேட் போயிருக்கு நம்ம எக்ஸாமின் பண்ணாக்கா அதை என்ன நம்ம க்யூர் பண்ணணும் அண்ட் கம்மிங் டு த நீ பெயின் நீ பெயினும் வந்து உங்களுக்கு அந்த மசில்னால் ஹோல்ட் பண்ண முடியாத வெயிட்ஸ் இன்னும் நீங்கள் ட்ரை கண்டினியூஸாக பண்ணவே மொத்த ப்ரெஷராக வந்து நீல் போயிடுறவே உங்களுக்கு அந்த நீ பெயின் க்ரியேட் ஆயிருக்கு ஸோ நம்ம ஃபஸ்ட்டு மசில் ட்ரீட் பண்ணால்தான் நீ பெயின் கியூர் ஆகிற சான்ஸ் இருக்குது",
+   "english": "Specifically, which region will you have your muscle tested for? It's our exam. What are we going to do about it? and Cumming two You're the pain You can't even come and hold on to that muscle. fits You're still driving continues The total amount of pressure You're the one who comes and goes pain To Create So if you have a thyroid in your first muscle, you're more likely to have pain."
+  },
+  {
+   "start": 184.76,
+   "end": 188.79,
+   "role": "Patient",
+   "text": "ஓகேங்க டாக்டர் நீங்கள் ப்ரொசீட் பண்ணுங்கள் நம்ம பார்த்துக்கலோங்க",
+   "english": "Okay, you do the processing. Take care of us"
+  },
+  {
+   "start": 189.76,
+   "end": 212.99,
+   "role": "Doctor",
+   "text": "நீங்கள் ஒரு ஸ்கேன் மட்டும் எடுத்துகிட்டு வாங்க ஆக்சுவலி இது போன் லெவலில் நமக்கு அஃபெக்ட் ஆகிருப்பானுன்னு தெரியணும் ஏன்னா நம்ம மசில் மசில் நம்ம ஃபோக்கஸ் பண்ணிப்போம் மேபி நீங்கள் பாடி பில்டிங் ஒன்று மசிலில் தான் இஷ்யூ இருக்குதுன்னு நினைப்பீங்க ஆனால் மேபி அது போன் என்ன மைனர் ஃப்ராக்சர் கூட ஆகிருக்க சான்ஸ் இருக்குது நமக்கு அந்த மசிலுக்கு ஓவராக இருக்குதுன்னு நமக்கு தெரியாது போன் என்ன ஆகிருக்குன்னு ஆனால் அதுவாக கூட ரீசன் இருக்கும் நம்ம அதை பார்த்து ப்ராப்பராக ட்ரீட் பண்ண வேண்டியிருப்போம்",
+   "english": "You just have to take a scan and buy it. Actually, we know that this will have an effect on the phone level, so let's focus on our muscles. Mappy you think bodybuilding is a muscle issue, but Mappie is a phone, what is the possibility of a minor fracture, we don't know what the muscle is, but it is a reason for us to look at it and make a proper thyroid."
+  },
+  {
+   "start": 213.8,
+   "end": 217.77,
+   "role": "Patient",
+   "text": "சரி ஓகேங்க டாக்டர் நான் ஸ்கேன் எடுத்துகிட்டு வரேன் நீங்கள் செக் பண்ணிட்டு சொல்லுங்கள்",
+   "english": "Okay, I'll take a scan. You check and tell me"
+  },
+  {
+   "start": 218.46,
+   "end": 219.14,
+   "role": "Patient",
+   "text": "தேங்க் யூ",
+   "english": "Thank you"
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

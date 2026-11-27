@@ -1,0 +1,61 @@
+{
+ "name": "recording 2fe6c712",
+ "recording": "test_recordings\\2fe6c712aae54219932a5eee10ced41d",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 3.42,
+   "end": 27.12,
+   "role": "Doctor",
+   "text": "ஹலோ டாக்டர் வாங்க எனக்கு என்ன பிரச்சன இருக்கு எனக்கு ஒரு ஒரு வாரமாவே கோல்ட்டும் இருக்கு அப்டியே காலு ரொம்ப வலிக்கிது டாக்டர் ஓகே அப்டியே ஜிப்புனு அப்டியே இழிப்புது டாக்டர் இந்த இந்த எடத்துல ஃபுல்லா எங்கள் ஃபுல்லா பெயினா இருக்கு டாக்டர் ஓகே  நேத்து நைட",
+   "english": "Hello, buy it. what problem do i have I have a week's worth of gold. Aptiye leg hurts a lot ok aptiye jipunu abtiye disgraceful this weight is fulla our fulla paina Okay, last night."
+  },
+  {
+   "start": 27.46,
+   "end": 51.35,
+   "role": "Doctor",
+   "text": "இட்லி தான் சாப்புட்டு அதுவே சாப்ப முடியில எந்த சைட்ல வச்சி சாப்புட்டேன் ரைட்டு அது வந்து ரொம்ப இதுவா இருக்கு ஓகே இது எவ்ளோ நாளா இருக்கு ஒரு ஒரு வாரமா இருக்கு டாக்டர் ஒரு வாரமா நானும் தைலோன் என்னோ வீட்ல இருக்குறதெல்லாம் பண்ணி பாத்தேன் ஆனா எதுவும் வேற எதாச்சும் ட",
+   "english": "Idli is what I eat and I can't eat it. I eat with any stool. Right, that's a lot of it. Okay, how long is this? It'll be a week For a week, I did everything that Thaylon and I had at home. But there's nothing else."
+  },
+  {
+   "start": 54.88,
+   "end": 68.19,
+   "role": "Patient",
+   "text": "மைக்ரோ கேமரா அந்த கேமரா வச்சு என்ன பண்ணுவோம்னா காதுக்குள்ள வந்து விட்டு பார்க்கணும் ஏதாச்சும் க்ளவ் வந்து டேர் ஆயிருக்கு அந்த மாதிரி",
+   "english": "The camera is a microcamera. Whatever we do, let's get in the ear and see. It's that kind of"
+  },
+  {
+   "start": 70.4,
+   "end": 90.83,
+   "role": "Patient",
+   "text": "அது உள்ளெல்லாம் எந்த இடத்துல விட மாட்டோம் அது ஜஸ்ட் ஒரு மைக்ரோ கேமரா தான் வெளியே தான் இருக்கும் அதுக்குள்ள வந்து என்ன இருக்குன்னு நம்ம செக் பண்ணலாம் இன்கேஸ் அது எதுவும் இல்லைன்னா அவங்க",
+   "english": "We won't let it go anywhere. It's just a micro camera on the outside and we can check what's inside."
+  },
+  {
+   "start": 90.88,
+   "end": 111.25,
+   "role": "Patient",
+   "text": "மெடிகேஷன்ஸ் குடுக்குற அந்த மட்டும் ஃபாலோ பண்ணுங்க ஒரு நியூக்கு வந்து இங்கே சேம் அதே ஷோ இருந்துச்சினா நீங்க வாங்க நம்ம அதுக்கப்பறம் என்னன்னு பாக்கலாம் பாக்கலாம் பேராசிட்டமா கன்ட்ரி பண்லாமா டாக்டர் நான் இப்ப குடுத்தத கன்ட்ரிபியூ பண்ணுங்க  மெடிக்கல் ஆயி",
+   "english": "Follow Medications Only Come on over to a new show and check it out here. Let's take a look at what's out there for us. Take control of what I'm doing now. as a medical"
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

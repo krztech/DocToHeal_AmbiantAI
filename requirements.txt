@@ -1,0 +1,41 @@
+# Python 3.10+. Install a CUDA build of torch first if you have an NVIDIA GPU.
+# Floors below = versions installed and working on the dev machine (Oct 2026).
+torch>=2.11
+torchaudio>=2.11
+# transformers 5.x exists but is untested here: stay on 4.x
+transformers>=4.57,<5
+accelerate>=1.15
+pyannote.audio>=4.0.7
+# doctor voice prints (ECAPA embedding, loaded directly via SpeechBrain)
+speechbrain>=1.0
+hyperpyyaml>=1.2
+ruamel.yaml<0.19      # 0.19 breaks hyperpyyaml
+
+soundfile>=0.14
+# trims diarization segments to the speech inside them (optional: skipped if missing; VAD_TRIM=false turns it off)
+silero-vad>=6.2
+sounddevice
+requests
+sentencepiece>=0.2.2
+# Best English translation (OPTIONAL: needs a C++ compiler on Windows, see README). Without it the script falls back to Ollama.
+# IndicTransToolkit
+# IndicConformer runtime. Use EITHER onnxruntime (CPU, works everywhere, fine for the 600M model)
+# OR onnxruntime-gpu (needs CUDA 12 + cuDNN 9). Never install both: they share one module.
+onnx==1.20.1
+onnxruntime
+# onnxruntime-gpu>=1.22
+# OPTIONAL, only if you convert Jivi to CTranslate2 (not wired into scribe_core.py yet)
+# faster-whisper>=1.2.1
+# only for the optional --notes hf backend
+bitsandbytes
+# guideline suggestions (optional --assist feature)
+pypdf>=6.19
+sentence-transformers>=5.7
+# only for eval_dialogues.py
+edge-tts
+jiwer
+# only for eval_metrics.py (imported there; were missing)
+psutil>=7.2
+sacrebleu>=2.6
+# tests (python -m pytest)
+pytest>=8

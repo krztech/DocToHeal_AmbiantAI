@@ -1,0 +1,215 @@
+{
+ "name": "recording 3b13b56f",
+ "recording": "test_recordings\\3b13b56fb9c24f6cbf45b84a5625e7b5",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.7,
+   "end": 2.44,
+   "role": "Patient",
+   "text": "Hello, Dr.",
+   "english": "Hello, Dr."
+  },
+  {
+   "start": 4.03,
+   "end": 6.63,
+   "role": "Doctor",
+   "text": "Hello, Dr. Yam. Good morning.",
+   "english": "Hello, Dr. Yam. Good morning."
+  },
+  {
+   "start": 4.11,
+   "end": 4.69,
+   "role": "Patient",
+   "text": "Hello, Doctor.",
+   "english": "Hello, Doctor."
+  },
+  {
+   "start": 7.77,
+   "end": 13.11,
+   "role": "Patient",
+   "text": "I'm having eye pain since day before yesterday.",
+   "english": "I'm having eye pain since day before yesterday."
+  },
+  {
+   "start": 14.24,
+   "end": 17.46,
+   "role": "Doctor",
+   "text": "Okay, can I know the cause of the eye pain?",
+   "english": "Okay, can I know the cause of the eye pain?"
+  },
+  {
+   "start": 18.66,
+   "end": 27.25,
+   "role": "Patient",
+   "text": "It is reddish in color, doctor. I can't open the eye also. But my right eye is perfectly alright.",
+   "english": "It is reddish in color, doctor. I can't open the eye also. But my right eye is perfectly alright."
+  },
+  {
+   "start": 25.85,
+   "end": 26.86,
+   "role": "Doctor",
+   "text": "quickly on.",
+   "english": "Quickly on."
+  },
+  {
+   "start": 27.54,
+   "end": 34.73,
+   "role": "Patient",
+   "text": "But my late pay is paying in courses fee. I don't know the reason. I didn't do anything.",
+   "english": "But my late pay is paying in courses fee. I don't know the reason. I didn't do anything."
+  },
+  {
+   "start": 35.47,
+   "end": 46.81,
+   "role": "Doctor",
+   "text": "is did you go to any open places or did you had a bath in beach or something like that where you are drawn to infection",
+   "english": "Is did you go to any open places or did you had a bath in beach or something like that where you are drawn to infection"
+  },
+  {
+   "start": 47.16,
+   "end": 54.54,
+   "role": "Patient",
+   "text": "No doctor. I will go to the office and then move. This is my routine. I didn't go anywhere.",
+   "english": "No doctor. I will go to the office and then move. This is my routine. I didn't go anywhere."
+  },
+  {
+   "start": 54.81,
+   "end": 56.68,
+   "role": "Doctor",
+   "text": "Did it rain yesterday?",
+   "english": "Did it rain yesterday?"
+  },
+  {
+   "start": 57.81,
+   "end": 61.22,
+   "role": "Patient",
+   "text": "Just whistling, not very much.",
+   "english": "Just whistling, not very much."
+  },
+  {
+   "start": 60.6,
+   "end": 73.38,
+   "role": "Doctor",
+   "text": "It might be related to the infection surrounding because of the surroundings. So what we do is to reduce the pain and",
+   "english": "It might be related to the infection surrounding because of the surroundings. So what we do is to reduce the pain and"
+  },
+  {
+   "start": 73.38,
+   "end": 86.16,
+   "role": "Doctor",
+   "text": "To reduce the reddishness in the eye, I will prescribe some drops. You need to take it twice a day and make sure that you are only using the drops in the infected eye, not in the normal eye.",
+   "english": "To reduce the reddishness in the eye, I will prescribe some drops. You need to take it twice a day and make sure that you are only using the drops in the infected eye, not in the normal eye."
+  },
+  {
+   "start": 87.91,
+   "end": 95.59,
+   "role": "Patient",
+   "text": "okay doctor but my head is also paining i don't know whether it is because of high pain or i don't know",
+   "english": "Okay doctor but my head is also paining i don't know whether it is because of high pain or i don't know"
+  },
+  {
+   "start": 95.59,
+   "end": 100.0,
+   "role": "Doctor",
+   "text": "So the head pain started along with the eye pain or it was a separate cause?",
+   "english": "So the head pain started along with the eye pain or it was a separate cause?"
+  },
+  {
+   "start": 101.62,
+   "end": 104.25,
+   "role": "Patient",
+   "text": "it almost started at the same time.",
+   "english": "It almost started at the same time."
+  },
+  {
+   "start": 105.5,
+   "end": 110.44,
+   "role": "Doctor",
+   "text": "okay it might be connected to the nerve so what we lose",
+   "english": "Okay it might be connected to the nerve so what we lose"
+  },
+  {
+   "start": 111.52,
+   "end": 130.41,
+   "role": "Doctor",
+   "text": "maybe we'll take a scan in the eye let's see whether it has any you know optical now has been impacted or not maybe with help of that maybe due to that also you might feel some head pain let's hope let's see this can first you take a scan you go to the next room and they will tell you like",
+   "english": "Maybe we'll take a scan in the eye let's see whether it has any you know optical now has been impacted or not maybe with help of that maybe due to that also you might feel some head pain let's hope let's see this can first you take a scan you go to the next room and they will tell you like"
+  },
+  {
+   "start": 130.41,
+   "end": 137.49,
+   "role": "Patient",
+   "text": "Why you are shocking me doctor? Just because I came for eye pain but you are saying I need to do scan.",
+   "english": "Why you are shocking me doctor? Just because I came for eye pain but you are saying I need to do scan."
+  },
+  {
+   "start": 137.87,
+   "end": 153.81,
+   "role": "Doctor",
+   "text": "since you mentioned a headache so we need to make sure like we need to understand what the root causes right so taking a scan is a better option so it is your opinion you can either take scan here or you can take a scan outside but",
+   "english": "Since you mentioned a headache so we need to make sure like we need to understand what the root causes right so taking a scan is a better option so it is your opinion you can either take scan here or you can take a scan outside but"
+  },
+  {
+   "start": 146.69,
+   "end": 147.86,
+   "role": "Patient",
+   "text": "taking a scan is a better",
+   "english": "Taking a scan is a better"
+  },
+  {
+   "start": 154.59,
+   "end": 159.48,
+   "role": "Doctor",
+   "text": "If you take an opinion from my end, I'll suggest you to",
+   "english": "If you take an opinion from my end, I'll suggest you to"
+  },
+  {
+   "start": 157.86,
+   "end": 158.82,
+   "role": "Patient",
+   "text": "my end, I'll tell you.",
+   "english": "My end, I'll tell you."
+  },
+  {
+   "start": 160.33,
+   "end": 166.79,
+   "role": "Doctor",
+   "text": "take a scan so that you can avoid much bigger damage in the future.",
+   "english": "Take a scan so that you can avoid much bigger damage in the future."
+  },
+  {
+   "start": 167.58,
+   "end": 168.65,
+   "role": "Patient",
+   "text": "Thank you, Dr. Tang.",
+   "english": "Thank you, Dr. Tang."
+  },
+  {
+   "start": 169.41,
+   "end": 170.11,
+   "role": "Doctor",
+   "text": "Okay, thank you.",
+   "english": "Okay, thank you."
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

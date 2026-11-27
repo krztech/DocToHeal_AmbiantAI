@@ -1,0 +1,7 @@
+{
+  "_note": "23 Oct 2026. Scripted reads, 11 recordings, scored against the read-aloud scripts with a rule-based lattice. NOT comparable with the targets until the gold set (stage 0) exists; shown only to demonstrate the checker. oiwer = hybrid design (label=en OR Flex >=70% Latin words); wer = old flow all-words; cer = old flow pooled; speaker_count_acc = old diarizer, 11 of 11 recordings.",
+  "oiwer": 44.3,
+  "wer": 49.5,
+  "cer": 31.1,
+  "speaker_count_acc": 100.0
+}

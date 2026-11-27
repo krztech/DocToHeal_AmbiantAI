@@ -1,0 +1,509 @@
+{
+ "name": "recording 0991b834",
+ "recording": "test_recordings\\0991b834d68244b8989bcab1eeaadc97",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.13,
+   "end": 2.26,
+   "role": "Doctor",
+   "text": "நம்ம உள்ள வாங்க",
+   "english": "Buy from us."
+  },
+  {
+   "start": 1.18,
+   "end": 1.53,
+   "role": "Patient",
+   "text": "நம்ம உள்ள",
+   "english": "It's in our"
+  },
+  {
+   "start": 2.43,
+   "end": 4.18,
+   "role": "Doctor",
+   "text": "உட்காருங்க என்ன பிரச்சனை சொல்லுங்க",
+   "english": "Sit down tell me what's the problem"
+  },
+  {
+   "start": 5.11,
+   "end": 9.11,
+   "role": "Patient",
+   "text": "என்ன பிரிக்கனா கால் வலி பிரிக்கினேன் நடுத்தா வலிது",
+   "english": "What kind of leg pain did i have Pain in the middle"
+  },
+  {
+   "start": 7.49,
+   "end": 8.06,
+   "role": "Doctor",
+   "text": "அஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 9.11,
+   "end": 9.84,
+   "role": "Doctor",
+   "text": "உம்",
+   "english": "You"
+  },
+  {
+   "start": 9.51,
+   "end": 11.37,
+   "role": "Patient",
+   "text": "உக்காண்ட ஏல",
+   "english": "Auction held"
+  },
+  {
+   "start": 12.11,
+   "end": 14.49,
+   "role": "Patient",
+   "text": "அதுதான் பிரச்சினையை போவோம்லாம் வலிக்குது",
+   "english": "That's what's causing the problem."
+  },
+  {
+   "start": 16.3,
+   "end": 17.8,
+   "role": "Patient",
+   "text": "ஆயுர்வேது மாத்த மாதிரி",
+   "english": "Ayurvedic model of meditation"
+  },
+  {
+   "start": 18.29,
+   "end": 19.35,
+   "role": "Doctor",
+   "text": "ஒரு மாசமா இருக்கு",
+   "english": "It's been a month"
+  },
+  {
+   "start": 19.02,
+   "end": 19.67,
+   "role": "Patient",
+   "text": "ஆஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 19.83,
+   "end": 22.73,
+   "role": "Doctor",
+   "text": "நீங்க இதுக்கு முன்னாடி ஏதாச்சும் ஹாஸ்பிட்டலுக்கு இல்லைன்னா",
+   "english": "You've never been to a hospital before."
+  },
+  {
+   "start": 22.07,
+   "end": 23.35,
+   "role": "Patient",
+   "text": "இல்லனா",
+   "english": "Isn't it"
+  },
+  {
+   "start": 23.25,
+   "end": 25.98,
+   "role": "Doctor",
+   "text": "இந்த மெடிக்கலுக்கு போயிட்டு என்ன மாத்திர எதனா போட்டீங்களா",
+   "english": "What did you just go through with this medicine?"
+  },
+  {
+   "start": 25.98,
+   "end": 26.44,
+   "role": "Patient",
+   "text": "பரவாயில்லை",
+   "english": "It's okay"
+  },
+  {
+   "start": 26.74,
+   "end": 27.06,
+   "role": "Doctor",
+   "text": "ஆஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 27.62,
+   "end": 28.75,
+   "role": "Patient",
+   "text": "ஆ வாங்கியெல்லாம் காவ்ட்டா",
+   "english": "Buy it all"
+  },
+  {
+   "start": 28.85,
+   "end": 32.33,
+   "role": "Doctor",
+   "text": "இது ரொம்ப வலிக்குதுங்களா உட்கார்ந்து எழுந்துக்க முடியலீங்களா சுத்தமா உங்களால",
+   "english": "Is it very painful? Can't you sit up? You're clean"
+  },
+  {
+   "start": 31.65,
+   "end": 34.2,
+   "role": "Patient",
+   "text": "தண்ணி அதிகத்தினாலதான் கொஞ்சம் அதிகம்",
+   "english": "A little too much water"
+  },
+  {
+   "start": 34.2,
+   "end": 34.81,
+   "role": "Doctor",
+   "text": "யாராக",
+   "english": "Who's who"
+  },
+  {
+   "start": 34.41,
+   "end": 36.63,
+   "role": "Patient",
+   "text": "நாடகு",
+   "english": "Play"
+  },
+  {
+   "start": 36.9,
+   "end": 38.47,
+   "role": "Doctor",
+   "text": "ஆஹ் ஓகே",
+   "english": "Ahhhh ok."
+  },
+  {
+   "start": 38.47,
+   "end": 39.54,
+   "role": "Patient",
+   "text": "நான்",
+   "english": "I'm"
+  },
+  {
+   "start": 39.97,
+   "end": 42.84,
+   "role": "Doctor",
+   "text": "வெயிட் வந்து செக் பண்ணிக்கலாம் வெளியே செக் பண்ணா",
+   "english": "Let's go check the weight and check it out."
+  },
+  {
+   "start": 44.3,
+   "end": 63.46,
+   "role": "Doctor",
+   "text": "இது வந்து பாத்தீங்கன்னா மூட்டு வலி வந்து பாத்தீங்கன்னா இந்த மூட்டு சுத்தி வந்து அதிகமான கொழுப்பு அந்த மாதிரி இருந்துச்சுன்னா இந்த பிரச்சனை எல்லாம் வரும் அது இல்லாம நமக்கு அந்த காய்கறிலாம் நீங்க ஒழுங்காக எடுத்துக்கல இந்த புரோட்டீன் எல்லாம் எடுத்துக்கலன்னா அந்த எலும்புல வந்து அந்த புரத சத்துன்னு சொல்லுவாங்க",
+   "english": "If it comes and comes and if it comes to joint pain, if this joint hammer comes and there is excess fat like that, then all this problem will come and without that we will have to take all this protein properly in that vegetable."
+  },
+  {
+   "start": 82.75,
+   "end": 102.04,
+   "role": "Doctor",
+   "text": "வந்து அதிகமாக இருக்கும் அதெல்லாம் சாப்பிட்டீங்கன்னா மூட்டு வலி கம்மியாகும் அதுக்கப்புறம் வாக்கிங் போங்க எப்பவுமே வாக்கிங் போனால் அந்த இடத்துல கொஞ்சம் பெயின் வந்து கம்மியாகும் நான் ஒரு சில மெடிசின்ஸும் கொடுக்கல உங்களுக்கு மெடிசன்ஸ் ஆயில் மட்டும் நீங்கள் இதை ஃபாலோ பண்ணாலே உங்களுக்கு சரியாயிடும் வேற ஃபீவர் கோல்டு அந்த மாதிரி ஏதாச்சும் இருக்குதுங்களா உங்களுக்கு",
+   "english": "If you eat a lot of it, the joint pain will be less. walking It's always going to go walking If you go there a little bit. pain I won't give you any medicine. motions Oil is the only thing that will work for you if you follow it. fever Is there anything like Gold? for you"
+  },
+  {
+   "start": 103.04,
+   "end": 107.54,
+   "role": "Patient",
+   "text": "நடத்தினே ஏதான் போயிருக்கிறேன் ஏதாவது வாடி வரேன் நானே",
+   "english": "That's what I've been doing I'm going to get something I am myself"
+  },
+  {
+   "start": 107.93,
+   "end": 108.27,
+   "role": "Doctor",
+   "text": "உம்",
+   "english": "You"
+  },
+  {
+   "start": 108.54,
+   "end": 109.5,
+   "role": "Patient",
+   "text": "அந்த நாங்க",
+   "english": "That's us"
+  },
+  {
+   "start": 110.09,
+   "end": 112.18,
+   "role": "Doctor",
+   "text": "அதுங்கதான் அதுங்க நாம",
+   "english": "That's the name."
+  },
+  {
+   "start": 113.65,
+   "end": 128.04,
+   "role": "Doctor",
+   "text": "நீங்க சரி நடக்கு அதுதான் நடந்தா வலிக்குதுன்னு சொல்றீங்க ஆனா நடக்கணும் அந்த காலத்துலாம் பாத்தீங்கன்னா நல்லா சாப்பிடுவாங்க நல்லா நடப்பாங்க அறுபது எழுபது எண்பது வயசு வரைக்கும் நல்லா சத்தா இருப்பாங்க இப்ப நம்ம என்ன பண்றோம்னா",
+   "english": "That's what happened, you're right. You say it hurts, but when you walk, you eat well. Good execution There will be good nutrition till the age of sixty-seven and 80. What are we doing now?"
+  },
+  {
+   "start": 128.33,
+   "end": 143.23,
+   "role": "Doctor",
+   "text": "நம்ம ஏதோ ஏதோ கண்டதை சாப்பிட்டு வெயிட்டு போட்டுச்சு நம்ம நந்தா கால் வலிக்குதுன்னு நினைக்கிறோம் ஆனா அது இல்ல நம்ம வெயிட்டு போட்டதுனாலதான் கால் வலிக்குது வெயிட் போடாம இருந்து நல்லா சத்து பொருள் நல்லா சாப்பிட்டீங்கன்னா அது நல்லா கேக்கும் நீங்க வந்து மீன் எல்லாம் நல்லா சாப்பிடுங்க மீன்",
+   "english": "Eat what we've seen and throw it away. Our Nanda I think the foot hurts. But it's not because of our weight loss, because if you eat a good nutritious food and do not put on weight, then it will be good. Fish"
+  },
+  {
+   "start": 143.23,
+   "end": 158.13,
+   "role": "Doctor",
+   "text": "முட்டை சிக்கன் எல்லாம் சாப்பிடுங்க அதெல்லாம் சாப்பிடலாதான் உங்களுக்கு இந்த மாதிரி பிரச்சனை எல்லாம் வரும் இதெல்லாம் சாப்பிட்டீங்கன்னா புரத சத்து எல்லாம் கத்துச்சுன்னா இதெல்லாம் வராது அது புரத சத்து எல்லாம் கத்துச்சுன்னா இன்னும் உடம்பு ஸ்ட்ராங்கா இருக்கும் இன்னும் நீங்க நல்லா வேலை நினைப்பீங்க அந்த வழியெல்லாம் தெரியாது",
+   "english": "Eat all the chicken eggs. If you don't eat all that, you will have this kind of problem. If you eat all this, if you chew all the protein, it won't come. If it chews all that protein, then you will be sick and you will think you are doing a good job. You will not know the way."
+  },
+  {
+   "start": 157.58,
+   "end": 157.9,
+   "role": "Patient",
+   "text": "ஆமா",
+   "english": "Yes"
+  },
+  {
+   "start": 166.27,
+   "end": 166.82,
+   "role": "Patient",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 167.73,
+   "end": 181.1,
+   "role": "Doctor",
+   "text": "ஏதாவது பிசோதெரபி எக்ஸசைஸ் ஏதாவது பண்ணலாம் அதுக்கு நீங்க பிசியோதெரப்பி எக்ஸசைஸ் பண்ணுற அளவுக்கு அவங்க அந்த அளவுக்கு பிரச்சனை இல்லைப்பா அவங்க பாத்தீங்கன்னா கம்மி தான் ஓகேங்களா அவங்க ஆல்ரெடி நடந்துட்டு இருக்காங்க வேலை செஞ்சிட்டு இருக்குதுன்னு சொல்றாங்க",
+   "english": "Any physiotherapy exercise can be done, so you don't have as much of a problem with it as you do with physiotherapy exercises. They're walking all the way. You say it's working"
+  },
+  {
+   "start": 173.22,
+   "end": 173.73,
+   "role": "Patient",
+   "text": "வந்த",
+   "english": "Has arrived"
+  },
+  {
+   "start": 177.96,
+   "end": 178.77,
+   "role": "Patient",
+   "text": "அவங்க ஆல்ரெடி",
+   "english": "He's already"
+  },
+  {
+   "start": 181.64,
+   "end": 197.27,
+   "role": "Doctor",
+   "text": "அவங்களுக்கு பாத்தீங்கன்னா இந்த ஊட்டச்சத்து அந்த இதெல்லாம் கம்மியா இருக்கு அவன் வந்து ரெகுலரா இந்த வெஜிடபிள்ஸ் அந்த மீன் இதெல்லாம் எடுத்தாலே போதும் பிஷ் ஆயில்னு ஒரு டேப்லெட் இருக்கும் ஓகேங்களா நான் அதை குடுக்குறேன் இன்கேஸ் வந்து அவங்களுக்கு மூட்டுல வந்து",
+   "english": "If you look at them, they are deficient in this nutrient. If he comes and takes all these vegetables and fish regularly, will there be a tablet of fish oil, okay? I'll cut it. Inkess came and clung to them."
+  },
+  {
+   "start": 197.27,
+   "end": 212.89,
+   "role": "Doctor",
+   "text": "அந்த லூப்ரிகேஷன் ஒன்று இருக்கும் அந்த லூப்ரிகேஷன் வந்து கம்மியாச்சுன்னா கூட இந்த எக் எலும்பு தேய்மானம் ஆச்சுன்னா அந்த பெயின் வரும் ஓகேங்களா நான் வந்து அதை கொடுக்குறேன் இன்கேஸ் அந்த லூப்ரிகேஷன் வந்து நம்ம அந்த எதுவும் ஆச்சுன்னா கூட பெயின் சரியாகும் டாக்டர் ஆனால் நான் இன்னொரு இடத்துக்கு போயிருங்க",
+   "english": "Even if that lubrication comes and goes, even if this bone is depleted, that pain will come, okay. I'll come and give it to you. In case that lubrication comes and even if that happens to us, the pain will be alright but I have to go somewhere else."
+  },
+  {
+   "start": 221.9,
+   "end": 222.22,
+   "role": "Patient",
+   "text": "அது",
+   "english": "It's"
+  },
+  {
+   "start": 224.25,
+   "end": 224.86,
+   "role": "Patient",
+   "text": "அவங்களுக்கு இது",
+   "english": "This is for them."
+  },
+  {
+   "start": 229.63,
+   "end": 246.47,
+   "role": "Doctor",
+   "text": "வெயிட் கொஞ்சம் அதிகமா இருக்கு அதுவும் இல்லாம அவங்களுக்கு வந்து இந்த ஊட்டச்சத்து கம்மியா இருக்கனால இந்த லூப்ரிகேஷன் கம்மியா இருக்கும் லூப்ரிகேஷன் கம்மியா இருந்தனால அது எலும்பு தெரியுமான அடைஞ்சு இருக்கும் ஏன்னா நீங்க சொல்றது வந்து ரிஸ்ட் எடுக்கணும் அந்த மாதிரி சொல்றதுக்கு எல்லாம் வந்து பாத்தீங்கன்னா ஒரு அறுபது ஏழு வயசு எடுத்துக்கணும்னு அந்த மாதிரி பண்ணலாம்",
+   "english": "The weight is a bit too much Without that also they come and because of this nutrient deficiency this lubrication is deficient and if there is luprication deficiency then it is bone-sensitive. rest If you want to say everything you want, you can do it for a sixty-seven-year-old."
+  },
+  {
+   "start": 244.16,
+   "end": 245.83,
+   "role": "Patient",
+   "text": "அறுபது ஏழு வயசு மூணு அந்த",
+   "english": "Sixty-seven-year-old"
+  },
+  {
+   "start": 246.96,
+   "end": 254.83,
+   "role": "Doctor",
+   "text": "அவங்களுக்கு வந்து மூட்டு தெரிஞ்சிருக்கு இதுக்கு மேலே நடக்க முடியாது இது பண்ணலாம் நான் கொடுக்குறோம் இது பண்ணி டேப்லெட் பண்ண போட்டு போட்டுட்டு அவங்க செய்கிற வேலையை செய்ய சொல்லணும்னா இது சரியாக",
+   "english": "They came to know about it. This can't go on anymore, I'll give it a go. It's okay to do this and put it on a tablet and tell them to do the job they're doing."
+  },
+  {
+   "start": 254.03,
+   "end": 254.66,
+   "role": "Patient",
+   "text": "சரி",
+   "english": "Okay"
+  },
+  {
+   "start": 255.4,
+   "end": 257.39,
+   "role": "Doctor",
+   "text": "சரிங்க டாக்டர்",
+   "english": "OK"
+  },
+  {
+   "start": 259.5,
+   "end": 275.11,
+   "role": "Patient",
+   "text": "நடந்தனாலதான் தண்ணி மக்களை ஏறதுனால யாரையும் ஏற இல்ல அதனால அதை வழங்கிடு நடந்தா சின்ன வரணும்னா பின்னாடி வந்து அப்படியே புத்துல இருக்கும்",
+   "english": "It was only because of the walk that the water reached the people that no one could climb it, so it was given to them. The little one will come back and stay the same."
+  },
+  {
+   "start": 263.69,
+   "end": 266.03,
+   "role": "Doctor",
+   "text": "சரிமா நாளை ஏன்னால",
+   "english": "Okay, why not tomorrow?"
+  },
+  {
+   "start": 270.91,
+   "end": 273.46,
+   "role": "Doctor",
+   "text": "சரி யாருதான் ஏன் ராகுல தோல்",
+   "english": "Okay, who is Rahul Skin?"
+  },
+  {
+   "start": 275.35,
+   "end": 275.85,
+   "role": "Patient",
+   "text": "ஆஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 275.85,
+   "end": 277.03,
+   "role": "Doctor",
+   "text": "வீடு நாக்க",
+   "english": "The tongue of the house"
+  },
+  {
+   "start": 277.03,
+   "end": 282.5,
+   "role": "Patient",
+   "text": "இந்த வரல வரலோக்கு வாங்க நடந்தா அதிகமா",
+   "english": "Buy this one took place Is it too much"
+  },
+  {
+   "start": 278.82,
+   "end": 280.7,
+   "role": "Doctor",
+   "text": "வலி டால வலியுறுத்த",
+   "english": "Emphasis on the pain"
+  },
+  {
+   "start": 282.94,
+   "end": 286.45,
+   "role": "Patient",
+   "text": "வேற இருக்கு மாத்திரக்கெல்லாம் போட மாட்டாங்க மெடிக்கல்ல கூட வாங்கி",
+   "english": "There's another one Don't just take it all Even buy a medicine."
+  },
+  {
+   "start": 286.45,
+   "end": 289.49,
+   "role": "Doctor",
+   "text": "மாத்திரெல்லாம் போடணும் அப்ப வழி வச்சுன்னா அப்ப எப்படி சொல்லுவாங்க",
+   "english": "How do you tell if it's the only way to go?"
+  },
+  {
+   "start": 286.48,
+   "end": 290.31,
+   "role": "Patient",
+   "text": "மாத்திர எல்லாம் போடணும் அப்போ ஒலி வச்சுன்னா அப்ப எப்படி சொல்லுவாங்க அதே பேக் மாட்டேன்",
+   "english": "How do you say it when it's all just a noise? I won't pack the same."
+  },
+  {
+   "start": 291.07,
+   "end": 298.57,
+   "role": "Doctor",
+   "text": "ஒரு வாட்டி போடுங்க சரியா வரீங்க அப்படின்னா மாத்திர போடக்கூடாதுன்னா நீங்க சத்தா சாப்பிடணும் ஏன்பா நீ இதெல்லாம் சொல்ல மாட்டியாப்பா நீ உங்களுக்கு",
+   "english": "Put on a stove All right, come on, if you don't want to put it on, you'll have to eat satta, but you're not going to tell me all this."
+  },
+  {
+   "start": 293.67,
+   "end": 294.06,
+   "role": "Patient",
+   "text": "அப்படின்னா",
+   "english": "Is that so?"
+  },
+  {
+   "start": 298.79,
+   "end": 301.52,
+   "role": "Doctor",
+   "text": "டெய்லி சொல்லிட்டுதான் சார் படிச்சுதானே இருக்கீங்க நீங்க",
+   "english": "You're just reading, sir, as the Daily says."
+  },
+  {
+   "start": 300.03,
+   "end": 300.49,
+   "role": "Patient",
+   "text": "வடிச்சுட்",
+   "english": "Format"
+  },
+  {
+   "start": 301.87,
+   "end": 310.63,
+   "role": "Doctor",
+   "text": "டெய்லியும் சொல்றான் ஆனா அவங்க எடுத்துக்க மாட்டேங்கிறான் அவன் வந்து கண்ணு முன்னாடி இருந்தா அவங்க மாத்து சாப்பிடுறாங்க நம்ம இங்கே வெளியே போயிட்டு நம்ம தான் அப்படிதான் பண்ணுவோம் அவன்",
+   "english": "Daily also says but he does not take it. He came in front of his eyes. They are eating We'll go out here and do the same for ourselves. He is"
+  },
+  {
+   "start": 308.02,
+   "end": 308.66,
+   "role": "Patient",
+   "text": "நம்ம தான் போ",
+   "english": "It's ours to go"
+  },
+  {
+   "start": 311.1,
+   "end": 316.03,
+   "role": "Doctor",
+   "text": "நீங்கதான் சொல்லி போட சொல்லுமா சரி",
+   "english": "Are you the one telling me? Okay"
+  },
+  {
+   "start": 313.92,
+   "end": 315.0,
+   "role": "Patient",
+   "text": "சரி",
+   "english": "Okay"
+  },
+  {
+   "start": 316.03,
+   "end": 316.61,
+   "role": "Patient",
+   "text": "டாட் கோம்",
+   "english": "Dot com"
+  },
+  {
+   "start": 318.02,
+   "end": 325.36,
+   "role": "Doctor",
+   "text": "ஆனா குடும்பத்தை வந்து நீங்க பாலோ பண்ணுங்க அது வந்து ஒரு வாரம் கழிச்சு அதே மாதிரி எடுத்துக்கலாம் நீங்க மறுபடியும் வாங்கணும் பாக்குறாங்க",
+   "english": "But come and visit your family. It's been a week since it arrived. You may want to buy the same again."
+  },
+  {
+   "start": 318.29,
+   "end": 319.02,
+   "role": "Patient",
+   "text": "ஆஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 325.68,
+   "end": 326.82,
+   "role": "Doctor",
+   "text": "ஆஹ் சரிங்களா",
+   "english": "Ahhhh, all right."
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

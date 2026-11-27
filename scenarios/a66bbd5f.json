@@ -1,0 +1,166 @@
+{
+ "name": "recording a66bbd5f",
+ "recording": "test_recordings\\a66bbd5fb3d5436abfeba6c73521ce27",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.65,
+   "end": 4.79,
+   "role": "Doctor",
+   "text": "ஹலோ டாக்டர் வாங்க என்ன பிரச்சனை உங்களுக்கு",
+   "english": "Hello, buy it. What's your problem?"
+  },
+  {
+   "start": 5.14,
+   "end": 17.88,
+   "role": "Patient",
+   "text": "எனக்கு ஒரு ஒரு வாரமாவே கோல்டும் இருக்கு அப்படியே காலை ரொம்ப வலிக்குது டாக்டர் ஓகே அப்படியே ஜிபுன்னு அப்படியே இழக்குது பெயினா இருக்கு டாக்டர்",
+   "english": "I have a week's worth of gold. It hurts so much in the morning, it's just like Jibunu is losing it."
+  },
+  {
+   "start": 18.15,
+   "end": 18.48,
+   "role": "Patient",
+   "text": "புரிய",
+   "english": "Understand"
+  },
+  {
+   "start": 18.48,
+   "end": 22.04,
+   "role": "Doctor",
+   "text": "நேத்து நைட்டு என்ன சாப்பிட்டீங்க நேற்று என்ன சாப்பிட்டீங்க",
+   "english": "What did you eat last night?"
+  },
+  {
+   "start": 22.68,
+   "end": 25.46,
+   "role": "Patient",
+   "text": "நேற்று நைட்டு இட்லி தான் இருக்குது சாப்பிட்டேன்",
+   "english": "Last night I ate an idli."
+  },
+  {
+   "start": 25.9,
+   "end": 31.76,
+   "role": "Patient",
+   "text": "இட்லி தான் அதுவே சாப்பிட முடியல இந்த சைட்ல வச்சு சாப்பிட்டேன் ரைட் காது வந்து ரொம்ப வெதுவா இருக்கு",
+   "english": "Idli is the only thing you can't eat with this stool. I ate The right ear is very warm."
+  },
+  {
+   "start": 26.46,
+   "end": 27.49,
+   "role": "Doctor",
+   "text": "அதுவே சாப்பிட முடியும்",
+   "english": "That's what you can eat."
+  },
+  {
+   "start": 32.46,
+   "end": 33.83,
+   "role": "Doctor",
+   "text": "ஓகே இது எவ்ளோ நல்லா இருக்கு",
+   "english": "Okay, how good is that?"
+  },
+  {
+   "start": 33.11,
+   "end": 33.97,
+   "role": "Patient",
+   "text": "அவ்வளவு நல்லா இருக்கு",
+   "english": "It's so good"
+  },
+  {
+   "start": 34.34,
+   "end": 36.09,
+   "role": "Patient",
+   "text": "ஒரு ஒரு வருமா இருக்கு",
+   "english": "Is there going to be one There's"
+  },
+  {
+   "start": 36.23,
+   "end": 37.54,
+   "role": "Doctor",
+   "text": "ஒரு வருமான நாள்",
+   "english": "A day of income"
+  },
+  {
+   "start": 37.12,
+   "end": 41.97,
+   "role": "Patient",
+   "text": "நானும் தையிலும் நினோ வீட்டுல இருக்கிறதெல்லாம் பண்ணி பார்த்தேன் ஆனா எதுவும் வேற ஏதாச்சும்",
+   "english": "Me and Taei did everything in Nino's house. But there's something else."
+  },
+  {
+   "start": 41.21,
+   "end": 43.82,
+   "role": "Doctor",
+   "text": "வேற ஏதாச்சும் டேப்லெட் அந்த மாதிரி ஏதாச்சும் இருப்பீங்களா",
+   "english": "Is there any other tablet like this?"
+  },
+  {
+   "start": 49.14,
+   "end": 49.74,
+   "role": "Doctor",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 51.84,
+   "end": 66.3,
+   "role": "Doctor",
+   "text": "விஸ் லை ஹாவ் ஸ்மால் மைக்ரோ கேமரா அந்த கேமரா வச்சு என்ன பண்ணுவோம்னா காதுக்குள்ளே வந்து விட்டு பார்த்துருவோம் ஏதாச்சும் ஜவ் வந்து டேராகி இருக்கான் அந்த மாதிரி",
+   "english": "The camera is a small microcamera. Whatever we do, let's get in the ear and see. It's like something's coming up."
+  },
+  {
+   "start": 68.56,
+   "end": 73.2,
+   "role": "Patient",
+   "text": "பயிரா இருக்கேன் டாக்டர் உள்ள வசினி அப்படியே பயன்படா",
+   "english": "I am the crop. Don't use the same as in-vacin"
+  },
+  {
+   "start": 71.68,
+   "end": 85.12,
+   "role": "Doctor",
+   "text": "வெளியேதான் இருக்கும் அதுக்குள்ள வந்து என்ன",
+   "english": "What's on the outside?"
+  },
+  {
+   "start": 99.22,
+   "end": 100.1,
+   "role": "Patient",
+   "text": "பேராசிட்டுமால்",
+   "english": "Paracetamol"
+  },
+  {
+   "start": 100.1,
+   "end": 106.75,
+   "role": "Doctor",
+   "text": "கண்டினியூ பண்ணல மாட்டாங்க நான் இப்ப கொடுத்து பண்ணுங்க மெடிக்கல் ஆயிட்டா பண்ணக்கூடாது",
+   "english": "Don't continue I'll give you now. Medical Aita should not be done"
+  },
+  {
+   "start": 108.03,
+   "end": 108.82,
+   "role": "Doctor",
+   "text": "சரி டாக்டர்",
+   "english": "Okay"
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

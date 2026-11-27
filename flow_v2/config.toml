@@ -1,0 +1,34 @@
+# Flow v2: audio -> (DeepFilterNet) -> Nemotron 3 Diarization -> Indic-Transcribe Flex (ONNX, offline) -> Qwen3-30B-A3B -> note.
+# The existing flow (scribe_core.py, api.py) is not used or changed by anything in this folder.
+
+[audio]
+sample_rate = 16000
+max_minutes = 90
+normalize_level = false      # the existing flow raises quiet recordings; off here so the two flows differ only in their models
+
+[denoise]
+enabled = false              # DeepFilterNet; optional. Needs `pip install deepfilternet` (see README). Works at 48 kHz internally.
+
+[diarization]
+repo = "nvidia/Nemotron-3-Diarization"   # loaded with transformers (no NeMo, no token needed)
+min_segment_s = 0.25         # shorter pieces are dropped
+merge_gap_s = 0.50           # same speaker, gap under this: one turn
+doctor = "first"             # same rule as the existing flow: "first" or a 0-based speaker index
+
+[transcribe]
+model_dir = "models/flex"                         # the tar is unpacked here on first use
+archive = "models/flex_repo/indic-transcribe-flex-fp16.tar"
+precision = "fp16"                                # fp16 = CUDA; int8 = CPU (needs variants/int8 tar)
+provider = "CUDAExecutionProvider"                # CPUExecutionProvider as the fallback
+mode = "mixed"                                    # native | mixed (English stays in Latin letters) | romanised
+languages = ["ta", "en", "hi"]                    # auto-detect picks among these per turn; one entry = fixed language
+max_chunk_s = 28.0                                # longer turns are cut into equal parts
+max_new_tokens = 512
+
+[notes]
+backend = "ollama"
+model = "qwen3:30b-a3b-instruct-2507-q4_K_M"     # change to the tag shown by `ollama list`
+temperature = 0.1            # same as the existing flow (a clinical note should not vary between runs)
+num_ctx = 8192
+num_predict = 1500
+release_gpu_first = true     # unload diarization + ASR from the GPU before the 30B model loads

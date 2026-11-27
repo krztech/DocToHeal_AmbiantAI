@@ -1,0 +1,201 @@
+{
+ "name": "recording fb33acaa",
+ "recording": "test_recordings\\fb33acaa2fd04e989c20caa529215103",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.08,
+   "end": 2.14,
+   "role": "Patient",
+   "text": "Good evening, Doctor.",
+   "english": "Good evening, Doctor."
+  },
+  {
+   "start": 4.05,
+   "end": 19.29,
+   "role": "Patient",
+   "text": "டாக்டர் ரொம்ப செஸ்ட் பெயினாக இருக்குது ரொம்ப ஹெவியாக பெயின் இருக்குது எனக்கு தெரிஞ்சு உள்ளதான் ரொம்ப வலிக்கிற மாதிரி இருக்குது அந்த சைட் செஸ்ட்டு அந்த சைடில் தான் ரொம்ப வலிக்குது என்னென்னு தெரியும் அன்மிக்காக ரொம்ப அழிச்சிட்ருக்கு நாமும் ஆட்டோ ஆட்டத்துலாம் பிடிச்சி மேனேஜ் பண்ணிட்டுருக்கேன் ஆனால் ரொம்ப பெயினாக தான் இருக்குது",
+   "english": "There is a lot of chest pain, very heavy pain, I know it is very painful, it is on the side, it hurts a lot. We are also managing the auto game. But it's a lot of pain."
+  },
+  {
+   "start": 13.43,
+   "end": 15.18,
+   "role": "Doctor",
+   "text": "நினைச்சது அன்பிக்கா ரொம்ப",
+   "english": "I thought it was too much, darling."
+  },
+  {
+   "start": 19.99,
+   "end": 23.84,
+   "role": "Doctor",
+   "text": "ஏதாவது சப்ளிமெண்ட்ஸ் எடுத்துகிறீங்களா கேஸ்ட்ரிக் இதுக்கான மாதிரி",
+   "english": "Are you taking any supplements? Castrick is the model for this."
+  },
+  {
+   "start": 23.35,
+   "end": 38.67,
+   "role": "Patient",
+   "text": "டாக்டர் கேஸ்ட்ரிக்கும் வந்து அப்பப்போ வரும் பேக் பெயின் வந்து ஜாஸ்தியாக இருக்கும் பின்னாடி பிடிச்சிக்கும் உங்களுக்கு இப்போ அந்த மாதிரி அவ்வளோ அடிக்கடி அவ்வளோ நடக்கும் நான் அது ரொம்ப கண்டுக்காதனால கொஞ்சம் ஃப்ரீயாக விட்டுட்டேன் ஓகே அது சரியாகிடும் அதனால் இப்போ ரொம்ப பெயினாக இருக்குது",
+   "english": "The back pain that comes and goes to the gastric also comes and you have a lot of back pain, now it's like that or it happens more often. I left it a little free because I didn't find it very much. Okay, that'll be fine, so now it's too much. pain There's"
+  },
+  {
+   "start": 34.47,
+   "end": 34.96,
+   "role": "Doctor",
+   "text": "சீன்",
+   "english": "Sean"
+  },
+  {
+   "start": 39.64,
+   "end": 41.83,
+   "role": "Doctor",
+   "text": "இதுக்கு முன்னாடி ஏதாவது நம்ம ஹார்ட் அட்டாக் வந்துட்டா",
+   "english": "Have we had a heart attack before?"
+  },
+  {
+   "start": 41.95,
+   "end": 42.56,
+   "role": "Patient",
+   "text": "ஆஹ்",
+   "english": "Ahhhh"
+  },
+  {
+   "start": 43.45,
+   "end": 49.2,
+   "role": "Doctor",
+   "text": "ஓகே ஸோ என்ன மாதிரி ஃபுட் டேட் டெலிவரி மேபி வீக்லி",
+   "english": "Ok so what kind of food date delivery maybe weekly"
+  },
+  {
+   "start": 50.54,
+   "end": 55.97,
+   "role": "Doctor",
+   "text": "ரைஸ் அதே ஒன்லி வெஜிடபிள்ஸ் இந்த மாதிரி எடுவீங்களா இல்லை மஞ்ச டைமாக ஃபுல்லாக ஜங்க் ஃபுட்ஸ்",
+   "english": "Rice is the only vegetable you can take this way. No time to walk, zinc fits"
+  },
+  {
+   "start": 56.07,
+   "end": 59.14,
+   "role": "Patient",
+   "text": "ஜங்க் ஃப்ரூட்ஸ் எல்லாமே மிக்சு தான் இருக்கும் எல்லாம் சாப்பிட்றேன்",
+   "english": "I eat everything that's a mix of zinc fruits."
+  },
+  {
+   "start": 59.6,
+   "end": 72.05,
+   "role": "Doctor",
+   "text": "ஸோ மெபி கொலஸ்ட்ரால் இருந்தால் இன்க்ரீஸ் ஆனதுனால பிளட் ஃபிளாத் தக்கப்போ உங்களுக்கு ஆகி உங்களுக்கே தெரியாது பிளட் ஃபிளாத் ஆகிட்டு ரெலீவ் ஆகிட்டுருக்கோம் அதோட பெயின் தான் உங்களுக்கு செஸ்ட் பெயின் வர்றதுக்கு தான் காரணமாக இருக்கும்",
+   "english": "So If you have high cholesterol increase If it is platelet You don't know if it's right for you. platelet We have been released. It's the pain that causes your chest pain."
+  },
+  {
+   "start": 73.12,
+   "end": 81.86,
+   "role": "Doctor",
+   "text": "ஸோ இதுக்கு சொல்யூஷன் பார்த்தீங்கன்னாக்கா ப்ராப்பர் டயட் தான் டயட்டில் ஹீலாகிறதுனால்தான் நம்ம வந்து எக்ஸாமின் பண்ணுற மாதிரி இருக்கும் ஆன்ஜிஓ பண்ணி",
+   "english": "So have you seen the solution to this? Proper diet is the only cure in the diet, that is why we come and do the kind of angio that is like doing the exam."
+  },
+  {
+   "start": 82.23,
+   "end": 90.26,
+   "role": "Doctor",
+   "text": "வேறு எங்கன்னா மேஜர் ப்ளாக் ஆகிருக்கு அதோடய இம்பேக்ட் உங்களுக்கு இப்போ செஸ்ட் பெயினில் தெரியுதுன்ற மாதிரியே இருக்கும் ப்ளட் ரீச் ஆகுது பம்ப் ஆக முடியாமல்",
+   "english": "It's a major block somewhere else. The effect is the same as what you now see on the chest pain, which is blood-reached and unable to be pumped."
+  },
+  {
+   "start": 88.02,
+   "end": 88.46,
+   "role": "Patient",
+   "text": "ஓகே",
+   "english": "Okay"
+  },
+  {
+   "start": 90.84,
+   "end": 94.55,
+   "role": "Doctor",
+   "text": "ஸோ இதை நம்ம எக்ஸாமின் பண்ணுறதுன்னா நீங்கள் ப்ராப்பராக டயர்ட்டு டேப்லெட்ஸ் ஃபாலோ பண்ணுங்கள்",
+   "english": "So, if you want to do this for our exam, you better follow the diet tablets."
+  },
+  {
+   "start": 94.85,
+   "end": 95.32,
+   "role": "Patient",
+   "text": "ம்",
+   "english": "M"
+  },
+  {
+   "start": 95.59,
+   "end": 96.88,
+   "role": "Doctor",
+   "text": "இதுக்கெல்லாம் நமக்கு தெரிஞ்சிடும்",
+   "english": "We all know this."
+  },
+  {
+   "start": 97.08,
+   "end": 98.85,
+   "role": "Patient",
+   "text": "இப்போதிக்கு என்ன பெயின் சரியா இருந்தால்",
+   "english": "What's for now pain If it's OK"
+  },
+  {
+   "start": 99.17,
+   "end": 102.85,
+   "role": "Doctor",
+   "text": "ஆ பெயின் வெளி டேப்லெட்ஸ் கொடுக்குறேன் ஸோ நீங்கள் அதை எடுத்துக்கோங்க",
+   "english": "Pain Out tablets I'll give you So you take it."
+  },
+  {
+   "start": 100.84,
+   "end": 101.23,
+   "role": "Patient",
+   "text": "சொல்லுங்க",
+   "english": "Tell me"
+  },
+  {
+   "start": 102.93,
+   "end": 108.98,
+   "role": "Doctor",
+   "text": "மோஸ்ட்லி பை நேச்சுரலாக நம்ம வந்து அதை க்யூர் ஐ மீன் கரெக்ட் பார்க்கலாம் டேப்லெட்ஸ் அண்ட் ஃபுட் மூலிமா",
+   "english": "Mostly by Naturally Come to Us and Check It Out Cure Eye Fish Correct Tablets and Food Moolima"
+  },
+  {
+   "start": 109.95,
+   "end": 113.14,
+   "role": "Doctor",
+   "text": "ஸோ இதில் பாசிபிள் வரனால நம்ம சர்ஜரியில் வந்து போகிறோம்",
+   "english": "So we come to our surgery because it is possible."
+  },
+  {
+   "start": 113.63,
+   "end": 116.23,
+   "role": "Patient",
+   "text": "because I think that this problem will get better and better.",
+   "english": "Because I think that this problem will get better and better."
+  },
+  {
+   "start": 118.16,
+   "end": 118.83,
+   "role": "Patient",
+   "text": "Thank you.",
+   "english": "Thank you."
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}

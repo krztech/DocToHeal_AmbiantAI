@@ -1,0 +1,131 @@
+{
+ "name": "recording ebdeb90a",
+ "recording": "test_recordings\\ebdeb90a164448bbabf2fe78e090777b",
+ "verified": false,
+ "review_checklist": [
+  "Listen to the audio and fix every segment: 'text' = what was really said (Tamil script, English words as spoken),",
+  "'english' = a correct English version, 'role' = Doctor / Patient / Companion / Third party.",
+  "Fix 'start' / 'end' if a segment is cut wrongly or two speakers are merged; add missing speech, delete noise.",
+  "Fill expect.drugs (name + dose really said) and expect.note_must (regex of facts the note must contain).",
+  "Set expect.speakers to the true number of voices. Then set verified to true."
+ ],
+ "segments": [
+  {
+   "start": 1.95,
+   "end": 2.92,
+   "role": "Doctor",
+   "text": "Hi, doctor. Good morning.",
+   "english": "Hi, doctor. Good morning."
+  },
+  {
+   "start": 1.97,
+   "end": 2.93,
+   "role": "Patient",
+   "text": "Hi, Doctor. Good morning.",
+   "english": "Hi, Doctor. Good morning."
+  },
+  {
+   "start": 3.07,
+   "end": 5.19,
+   "role": "Doctor",
+   "text": "I couldn't have a seat.",
+   "english": "I couldn't have a seat."
+  },
+  {
+   "start": 6.06,
+   "end": 17.75,
+   "role": "Patient",
+   "text": "ஃபார் த பாஸ்ட் த்ரீ டேஸ் ஐ ஃபீல் லைக் ஐ எம் ஹேவிங் பெயின் இன் மை கிட்னி ஐ மீன் தைட் ஸ்ட்ரோங் ஐட் ஐ மே ஹேவ் கிட்னி ஸ்ட்ரோங்",
+   "english": "For the past 3 days I walk I'm having pain in my kidney I start eating fish I've got kidney strong"
+  },
+  {
+   "start": 19.47,
+   "end": 21.65,
+   "role": "Doctor",
+   "text": "Okay. Adios.",
+   "english": "Okay. Adios."
+  },
+  {
+   "start": 20.55,
+   "end": 21.33,
+   "role": "Patient",
+   "text": "அபிச",
+   "english": "Abhisa"
+  },
+  {
+   "start": 21.92,
+   "end": 28.33,
+   "role": "Doctor",
+   "text": "Have you taken any scan before or have you consulted any doctor or do you have any previous report regarding this one?",
+   "english": "Have you taken any scan before or have you consulted any doctor or do you have any previous report regarding this one?"
+  },
+  {
+   "start": 29.04,
+   "end": 37.97,
+   "role": "Patient",
+   "text": "No, I just followed a diet, the natural medicine or a way of food, which still I feel like the pain is there.",
+   "english": "No, I just followed a diet, the natural medicine or a way of food, which still I feel like the pain is there."
+  },
+  {
+   "start": 32.77,
+   "end": 33.39,
+   "role": "Doctor",
+   "text": "We didn't know.",
+   "english": "We didn't know."
+  },
+  {
+   "start": 39.48,
+   "end": 52.23,
+   "role": "Doctor",
+   "text": "ஓகே சோ சின்ஸ் யூ செட் யூ ஓர் ஹேவிங் மோர் பெயின் இன் த கிட்னி வாட் வீ டூ இனிஷியலி ஐல் பிரிஸ்கிரைப் சம் மெடிசன் தட ரெடியூசஸ் யுர பெய் சோயில் கிளா பெயின் கில்லர் லைக்",
+   "english": "Okay so sins you set you or having more pain in the kidneys what we two initially i will prescribe sum medicine track reduce your pey soil claw pain killer like"
+  },
+  {
+   "start": 54.03,
+   "end": 70.86,
+   "role": "Doctor",
+   "text": "like 0 doll xp so it will reduce the pain for time being and i will also prescribe a scan so what we can do is we can go for an ultrasound scan and we can check for whether is there any stone formation in the kidney or not",
+   "english": "Like 0 doll xp so it will reduce the pain for time being and i will also prescribe a scan so what we can do is we can go for an ultrasound scan and we can check for whether is there any stone formation in the kidney or not"
+  },
+  {
+   "start": 73.53,
+   "end": 77.05,
+   "role": "Patient",
+   "text": "Do I need to go under surgery at any chance?",
+   "english": "Do I need to go under surgery at any chance?"
+  },
+  {
+   "start": 77.54,
+   "end": 93.74,
+   "role": "Doctor",
+   "text": "uh let us wait for the scan report because uh without uh scan report we can't assume or we can't tell right so let's uh wait uh till for the scan report and once that is done we'll just have a word later",
+   "english": "Uh let us wait for the scan report because uh without uh scan report we can't assume or we can't tell right so let's uh wait uh till for the scan report and once that is done we'll just have a word later"
+  },
+  {
+   "start": 94.35,
+   "end": 97.99,
+   "role": "Patient",
+   "text": "Okay, doctor. I'll take the scan report and share it in your WhatsApp.",
+   "english": "Okay, doctor. I'll take the scan report and share it in your WhatsApp."
+  },
+  {
+   "start": 98.58,
+   "end": 100.25,
+   "role": "Doctor",
+   "text": "Yeah, sure. Thank you.",
+   "english": "Yeah, sure. Thank you."
+  }
+ ],
+ "expect": {
+  "speakers": 2,
+  "min_role_accuracy": 0.9,
+  "min_lang_accuracy": 0.9,
+  "max_wer_original": 0.35,
+  "max_wer_english": 0.45,
+  "drugs": [],
+  "flags": [],
+  "note_status": "ok",
+  "note_must": [],
+  "note_must_not": []
+ }
+}
